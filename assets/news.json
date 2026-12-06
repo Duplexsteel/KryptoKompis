@@ -1,5 +1,89 @@
 [
 {
+"title": "Payward wins conditional OCC approval for US national trust bank",
+"link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-06T14:08:00+00:00"
+},
+{
+"title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+"link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+"source": "Decrypt",
+"at": "2026-12-06T14:01:02+00:00"
+},
+{
+"title": "France’s DeFi liability proposal could leave platforms paying",
+"link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-06T14:00:00+00:00"
+},
+{
+"title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+"link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+"source": "Decrypt",
+"at": "2026-12-06T11:37:58+00:00"
+},
+{
+"title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+"link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-06T10:40:00+00:00"
+},
+{
+"title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+"link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-06T07:40:00+00:00"
+},
+{
+"title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+"link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+"source": "Bitcoin Magazine",
+"at": "2026-12-05T19:48:22+00:00"
+},
+{
+"title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+"link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+"source": "CoinDesk",
+"at": "2026-12-05T17:56:00+00:00"
+},
+{
+"title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+"link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+"source": "Decrypt",
+"at": "2026-12-05T17:01:02+00:00"
+},
+{
+"title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+"link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+"source": "CoinDesk",
+"at": "2026-12-05T16:10:48+00:00"
+},
+{
+"title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+"link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+"source": "Decrypt",
+"at": "2026-12-05T16:01:02+00:00"
+},
+{
+"title": "Here’s what happened in crypto today",
+"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-05T14:31:00+00:00"
+},
+{
+"title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+"link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+"source": "CoinDesk",
+"at": "2026-12-05T14:28:51+00:00"
+},
+{
+"title": "Binance announces post-quantum upgrade for blockchain security",
+"link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-05T14:23:00+00:00"
+},
+{
 "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
 "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
 "source": "Decrypt",
@@ -88,12 +172,6 @@
 "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "source": "Cointelegraph",
 "at": "2026-12-04T22:46:06+00:00"
-},
-{
-"title": "Here’s what happened in crypto today",
-"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-04T22:28:34+00:00"
 },
 {
 "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -192,12 +270,6 @@
 "at": "2026-12-04T18:15:47+00:00"
 },
 {
-"title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
-"source": "Bitcoin Magazine",
-"at": "2026-12-04T18:13:21+00:00"
-},
-{
 "title": "CFTC sets out public-interest test for prediction markets",
 "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "source": "Cointelegraph",
@@ -286,77 +358,5 @@
 "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "source": "Cointelegraph",
 "at": "2026-12-04T12:38:40+00:00"
-},
-{
-"title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-"link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-"source": "Decrypt",
-"at": "2026-12-04T12:27:35+00:00"
-},
-{
-"title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-"link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-"source": "CoinDesk",
-"at": "2026-12-04T12:17:26+00:00"
-},
-{
-"title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-"link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-"source": "CoinDesk",
-"at": "2026-12-04T11:55:07+00:00"
-},
-{
-"title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-"link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-"source": "CoinDesk",
-"at": "2026-12-04T11:20:46+00:00"
-},
-{
-"title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-"link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-"source": "CoinDesk",
-"at": "2026-12-04T11:01:10+00:00"
-},
-{
-"title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-"link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-"source": "CoinDesk",
-"at": "2026-12-04T11:00:12+00:00"
-},
-{
-"title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-"link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-04T10:54:21+00:00"
-},
-{
-"title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-"link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-"source": "CoinDesk",
-"at": "2026-12-04T10:45:01+00:00"
-},
-{
-"title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-"link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-"source": "Decrypt",
-"at": "2026-12-04T10:36:15+00:00"
-},
-{
-"title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-"link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-"source": "CoinDesk",
-"at": "2026-12-04T10:27:10+00:00"
-},
-{
-"title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
-"link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
-"source": "CoinDesk",
-"at": "2026-12-04T09:41:21+00:00"
-},
-{
-"title": "Hardware wallet implants may share a source, Mark Karpelès says",
-"link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-04T09:40:24+00:00"
 }
 ]
