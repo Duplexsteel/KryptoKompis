@@ -1,5 +1,137 @@
 [
 {
+"title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
+"link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
+"source": "Bitcoin Magazine",
+"at": "2026-12-16T14:58:00+00:00"
+},
+{
+"title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
+"link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
+"source": "Bitcoin Magazine",
+"at": "2026-12-16T14:16:01+00:00"
+},
+{
+"title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
+"source": "Bitcoin Magazine",
+"at": "2026-12-16T14:07:18+00:00"
+},
+{
+"title": "Bitcoin's obituaries are back, and that's a good thing",
+"link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
+"source": "CoinDesk",
+"at": "2026-12-16T14:00:00+00:00"
+},
+{
+"title": "Here’s what happened in crypto today",
+"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T13:44:09+00:00"
+},
+{
+"title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+"link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T13:15:00+00:00"
+},
+{
+"title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+"link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
+"source": "CoinDesk",
+"at": "2026-12-16T13:13:29+00:00"
+},
+{
+"title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+"link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T13:05:34+00:00"
+},
+{
+"title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+"link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+"source": "Decrypt",
+"at": "2026-12-16T13:01:02+00:00"
+},
+{
+"title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+"link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+"source": "CoinDesk",
+"at": "2026-12-16T13:00:00+00:00"
+},
+{
+"title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+"link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+"source": "CoinDesk",
+"at": "2026-12-16T12:21:44+00:00"
+},
+{
+"title": "Live updates: Bitcoin set to re-test lows as stocks and dollar surge",
+"link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
+"source": "CoinDesk",
+"at": "2026-12-16T12:01:03+00:00"
+},
+{
+"title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+"link": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
+"source": "CoinDesk",
+"at": "2026-12-16T11:05:11+00:00"
+},
+{
+"title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+"link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
+"source": "CoinDesk",
+"at": "2026-12-16T10:45:46+00:00"
+},
+{
+"title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+"link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T10:26:07+00:00"
+},
+{
+"title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+"link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T10:05:34+00:00"
+},
+{
+"title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+"link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T08:43:09+00:00"
+},
+{
+"title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+"link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T08:07:29+00:00"
+},
+{
+"title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+"link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T04:32:00+00:00"
+},
+{
+"title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+"link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T03:29:45+00:00"
+},
+{
+"title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+"link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+"source": "CoinDesk",
+"at": "2026-12-16T03:20:01+00:00"
+},
+{
+"title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+"link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-16T01:55:33+00:00"
+},
+{
 "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
 "link": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
 "source": "Bitcoin Magazine",
@@ -10,12 +142,6 @@
 "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
 "source": "Decrypt",
 "at": "2026-12-15T22:32:00+00:00"
-},
-{
-"title": "Here’s what happened in crypto today",
-"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T22:31:49+00:00"
 },
 {
 "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
@@ -180,12 +306,6 @@
 "at": "2026-12-15T14:55:50+00:00"
 },
 {
-"title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
-"link": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
-"source": "Bitcoin Magazine",
-"at": "2026-12-15T14:05:00+00:00"
-},
-{
 "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
 "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
 "source": "Decrypt",
@@ -210,12 +330,6 @@
 "at": "2026-12-15T13:30:00+00:00"
 },
 {
-"title": "Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par",
-"link": "https://bitcoinmagazine.com/news/strive-asst-raises-sata-dividend-to-13-50",
-"source": "Bitcoin Magazine",
-"at": "2026-12-15T13:18:04+00:00"
-},
-{
 "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
 "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "source": "Cointelegraph",
@@ -234,12 +348,6 @@
 "at": "2026-12-15T12:49:58+00:00"
 },
 {
-"title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
-"link": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
-"source": "Bitcoin Magazine",
-"at": "2026-12-15T12:49:34+00:00"
-},
-{
 "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
 "link": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
 "source": "CoinDesk",
@@ -250,113 +358,5 @@
 "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
 "source": "Decrypt",
 "at": "2026-12-15T11:50:46+00:00"
-},
-{
-"title": "Euroclear, French central bank launch tokenized debt in $322B market",
-"link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T11:39:06+00:00"
-},
-{
-"title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-"link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T11:30:00+00:00"
-},
-{
-"title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-"link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-"source": "Decrypt",
-"at": "2026-12-15T11:11:07+00:00"
-},
-{
-"title": "EU regulator urges crypto users to avoid unauthorized providers",
-"link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T10:57:55+00:00"
-},
-{
-"title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
-"link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
-"source": "CoinDesk",
-"at": "2026-12-15T10:46:49+00:00"
-},
-{
-"title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-"link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-"source": "Decrypt",
-"at": "2026-12-15T10:40:27+00:00"
-},
-{
-"title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
-"link": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
-"source": "CoinDesk",
-"at": "2026-12-15T10:21:44+00:00"
-},
-{
-"title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-"link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T09:48:27+00:00"
-},
-{
-"title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
-"link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
-"source": "CoinDesk",
-"at": "2026-12-15T07:53:16+00:00"
-},
-{
-"title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-"link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T07:49:13+00:00"
-},
-{
-"title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-"link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T05:38:11+00:00"
-},
-{
-"title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-"link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-"source": "CoinDesk",
-"at": "2026-12-15T04:42:43+00:00"
-},
-{
-"title": "US states sue to block CFTC’s new prediction market rule",
-"link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T01:43:07+00:00"
-},
-{
-"title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-"link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-14T23:39:02+00:00"
-},
-{
-"title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
-"link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
-"source": "CoinDesk",
-"at": "2026-12-14T23:13:16+00:00"
-},
-{
-"title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-"link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-"source": "Decrypt",
-"at": "2026-12-14T22:36:03+00:00"
-},
-{
-"title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-"link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-14T22:29:25+00:00"
-},
-{
-"title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-"link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-"source": "Decrypt",
-"at": "2026-12-14T22:09:44+00:00"
 }
 ]
