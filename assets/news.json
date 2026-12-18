@@ -1,6 +1,294 @@
 [
 {
-"title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+"title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+"link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+"source": "CoinDesk",
+"at": "2026-12-18T10:37:46+00:00"
+},
+{
+"title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+"link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+"source": "Decrypt",
+"at": "2026-12-18T10:31:02+00:00"
+},
+{
+"title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+"link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-18T09:54:19+00:00"
+},
+{
+"title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+"link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+"source": "CoinDesk",
+"at": "2026-12-18T07:52:10+00:00"
+},
+{
+"title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+"link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-18T07:24:15+00:00"
+},
+{
+"title": "Here’s what happened in crypto today",
+"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-18T06:00:00+00:00"
+},
+{
+"title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+"link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+"source": "CoinDesk",
+"at": "2026-12-18T05:30:56+00:00"
+},
+{
+"title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+"link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-18T04:43:46+00:00"
+},
+{
+"title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+"link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-18T01:45:14+00:00"
+},
+{
+"title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+"link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-18T00:18:02+00:00"
+},
+{
+"title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+"link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+"source": "Decrypt",
+"at": "2026-12-17T22:59:41+00:00"
+},
+{
+"title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+"link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+"source": "Decrypt",
+"at": "2026-12-17T22:41:13+00:00"
+},
+{
+"title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+"link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T22:27:14+00:00"
+},
+{
+"title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+"link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T22:02:28+00:00"
+},
+{
+"title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+"link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+"source": "CoinDesk",
+"at": "2026-12-17T21:47:02+00:00"
+},
+{
+"title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+"link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T21:44:08+00:00"
+},
+{
+"title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+"link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+"source": "Decrypt",
+"at": "2026-12-17T21:35:52+00:00"
+},
+{
+"title": "Japan’s megabanks near stablecoin trading approval: Report",
+"link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T20:55:43+00:00"
+},
+{
+"title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+"link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+"source": "CoinDesk",
+"at": "2026-12-17T20:44:33+00:00"
+},
+{
+"title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+"link": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T20:35:38+00:00"
+},
+{
+"title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+"link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+"source": "Decrypt",
+"at": "2026-12-17T20:05:41+00:00"
+},
+{
+"title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+"link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T20:05:06+00:00"
+},
+{
+"title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T19:19:08+00:00"
+},
+{
+"title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
+"link": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T19:09:08+00:00"
+},
+{
+"title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+"link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+"source": "Decrypt",
+"at": "2026-12-17T18:46:03+00:00"
+},
+{
+"title": "Russia, Brazil move to close gaps in crypto regulation",
+"link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T18:45:33+00:00"
+},
+{
+"title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
+"link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T18:35:29+00:00"
+},
+{
+"title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+"link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+"source": "Decrypt",
+"at": "2026-12-17T18:01:58+00:00"
+},
+{
+"title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+"link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+"source": "CoinDesk",
+"at": "2026-12-17T18:00:00+00:00"
+},
+{
+"title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+"link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T17:35:38+00:00"
+},
+{
+"title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+"link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T17:12:06+00:00"
+},
+{
+"title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+"link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+"source": "Decrypt",
+"at": "2026-12-17T17:06:05+00:00"
+},
+{
+"title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
+"link": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T16:55:00+00:00"
+},
+{
+"title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+"link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+"source": "Decrypt",
+"at": "2026-12-17T16:26:58+00:00"
+},
+{
+"title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+"link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+"source": "CoinDesk",
+"at": "2026-12-17T16:11:38+00:00"
+},
+{
+"title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+"link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+"source": "CoinDesk",
+"at": "2026-12-17T16:09:17+00:00"
+},
+{
+"title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
+"link": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T15:45:00+00:00"
+},
+{
+"title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+"link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+"source": "Decrypt",
+"at": "2026-12-17T15:27:34+00:00"
+},
+{
+"title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+"link": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T14:58:00+00:00"
+},
+{
+"title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
+"link": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T14:25:00+00:00"
+},
+{
+"title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+"source": "Bitcoin Magazine",
+"at": "2026-12-17T14:00:50+00:00"
+},
+{
+"title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+"link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T14:00:00+00:00"
+},
+{
+"title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+"link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T13:13:17+00:00"
+},
+{
+"title": "Tokenized stocks find an unlikely growth engine in memecoins",
+"link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T13:00:00+00:00"
+},
+{
+"title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+"link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+"source": "CoinDesk",
+"at": "2026-12-17T13:00:00+00:00"
+},
+{
+"title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+"link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T12:30:46+00:00"
+},
+{
+"title": "Bitcoin's scariest signal is here and it has a bullish history",
+"link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+"source": "CoinDesk",
+"at": "2026-12-17T12:22:17+00:00"
+},
+{
+"title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+"link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"source": "Cointelegraph",
+"at": "2026-12-17T11:39:11+00:00"
+},
+{
+"title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
 "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
 "source": "CoinDesk",
 "at": "2026-12-17T11:06:15+00:00"
@@ -28,12 +316,6 @@
 "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "source": "Cointelegraph",
 "at": "2026-12-17T08:17:35+00:00"
-},
-{
-"title": "Here’s what happened in crypto today",
-"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-17T06:00:00+00:00"
 },
 {
 "title": "Major privacy coin debuts quantum defenses on its mainnet",
@@ -72,291 +354,9 @@
 "at": "2026-12-16T21:44:46+00:00"
 },
 {
-"title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-"link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T21:30:12+00:00"
-},
-{
 "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
 "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "source": "Cointelegraph",
 "at": "2026-12-16T21:19:53+00:00"
-},
-{
-"title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-"link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
-"source": "CoinDesk",
-"at": "2026-12-16T21:13:58+00:00"
-},
-{
-"title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
-"link": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T21:00:20+00:00"
-},
-{
-"title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-"link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-"source": "Decrypt",
-"at": "2026-12-16T20:36:03+00:00"
-},
-{
-"title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-"link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T20:20:56+00:00"
-},
-{
-"title": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
-"link": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T20:15:35+00:00"
-},
-{
-"title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
-"link": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T20:10:37+00:00"
-},
-{
-"title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
-"link": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T20:03:36+00:00"
-},
-{
-"title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-"link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-"source": "Decrypt",
-"at": "2026-12-16T19:46:03+00:00"
-},
-{
-"title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-"link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-"source": "Decrypt",
-"at": "2026-12-16T19:17:12+00:00"
-},
-{
-"title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-"link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T18:54:11+00:00"
-},
-{
-"title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-"link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-"source": "CoinDesk",
-"at": "2026-12-16T18:50:08+00:00"
-},
-{
-"title": "For the first time in three years, bitcoin is falling harder than other coins",
-"link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-"source": "CoinDesk",
-"at": "2026-12-16T18:22:25+00:00"
-},
-{
-"title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-"link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-"source": "Decrypt",
-"at": "2026-12-16T18:19:29+00:00"
-},
-{
-"title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-"link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T18:17:25+00:00"
-},
-{
-"title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-"link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
-"source": "CoinDesk",
-"at": "2026-12-16T17:53:34+00:00"
-},
-{
-"title": "Why Bitcoin is The Cybersecurity Highground",
-"link": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T17:30:18+00:00"
-},
-{
-"title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-"link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-"source": "Decrypt",
-"at": "2026-12-16T17:15:02+00:00"
-},
-{
-"title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
-"link": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T16:44:54+00:00"
-},
-{
-"title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-"link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T16:24:15+00:00"
-},
-{
-"title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-"link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-"source": "Decrypt",
-"at": "2026-12-16T16:18:09+00:00"
-},
-{
-"title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-"link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
-"source": "CoinDesk",
-"at": "2026-12-16T16:01:47+00:00"
-},
-{
-"title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%",
-"link": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
-"source": "CoinDesk",
-"at": "2026-12-16T16:00:00+00:00"
-},
-{
-"title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
-"link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T14:58:00+00:00"
-},
-{
-"title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
-"link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T14:16:01+00:00"
-},
-{
-"title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
-"source": "Bitcoin Magazine",
-"at": "2026-12-16T14:07:18+00:00"
-},
-{
-"title": "Bitcoin's obituaries are back, and that's a good thing",
-"link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-"source": "CoinDesk",
-"at": "2026-12-16T14:00:00+00:00"
-},
-{
-"title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-"link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T13:15:00+00:00"
-},
-{
-"title": "Turkey makes first known arrests over promotion of crypto prediction markets",
-"link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-"source": "CoinDesk",
-"at": "2026-12-16T13:13:29+00:00"
-},
-{
-"title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-"link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T13:05:34+00:00"
-},
-{
-"title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-"link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-"source": "Decrypt",
-"at": "2026-12-16T13:01:02+00:00"
-},
-{
-"title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-"link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-"source": "CoinDesk",
-"at": "2026-12-16T13:00:00+00:00"
-},
-{
-"title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-"link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-"source": "CoinDesk",
-"at": "2026-12-16T12:21:44+00:00"
-},
-{
-"title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-"link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-"source": "CoinDesk",
-"at": "2026-12-16T12:01:03+00:00"
-},
-{
-"title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
-"link": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
-"source": "CoinDesk",
-"at": "2026-12-16T11:05:11+00:00"
-},
-{
-"title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-"link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T10:26:07+00:00"
-},
-{
-"title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-"link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T10:05:34+00:00"
-},
-{
-"title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-"link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T08:43:09+00:00"
-},
-{
-"title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-"link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T08:07:29+00:00"
-},
-{
-"title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-"link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T04:32:00+00:00"
-},
-{
-"title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-"link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T03:29:45+00:00"
-},
-{
-"title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-"link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-16T01:55:33+00:00"
-},
-{
-"title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-"link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-"source": "Decrypt",
-"at": "2026-12-15T22:32:00+00:00"
-},
-{
-"title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-"link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T22:02:20+00:00"
-},
-{
-"title": "WisdomTree secures SEC relief for tokenized ETF shares",
-"link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T21:47:40+00:00"
-},
-{
-"title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-"link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"source": "Cointelegraph",
-"at": "2026-12-15T21:10:26+00:00"
-},
-{
-"title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-"link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-"source": "Decrypt",
-"at": "2026-12-15T20:46:03+00:00"
 }
 ]
